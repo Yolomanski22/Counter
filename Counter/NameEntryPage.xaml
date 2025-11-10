@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Counter.NameEntryPage"
+    Title="New counter">
+    <VerticalStackLayout Padding="20" Spacing="15">
+        <Label
+            Text="Enter a name for the counter (optional):"
+            FontAttributes="Bold"
+            FontSize="16" />
+        <Entry
+            x:Name="NameEntry"
+            Placeholder="Counter name"
+            HorizontalOptions="FillAndExpand" />
+        <HorizontalStackLayout Spacing="12" HorizontalOptions="Center">
+            <Button Text="Create" Clicked="OnCreateClicked" BackgroundColor="#0078D7" TextColor="White" />
+            <Button Text="Cancel" Clicked="OnCancelClicked" />
+        </HorizontalStackLayout>
+    </VerticalStackLayout>
+</ContentPage>
