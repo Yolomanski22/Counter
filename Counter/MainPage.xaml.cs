@@ -11,11 +11,10 @@ public partial class MainPage : ContentPage
 
     private async void OnAddCounterClicked(object sender, EventArgs e)
     {
-        // Open the modal page to get an optional name for the counter.
-        // If the user cancels the modal, GetNameAsync returns null -> do not create a counter.
+
         var name = await NameEntryPage.GetNameAsync();
 
-        if (name is null) // user pressed Cancel or dismissed the page
+        if (name is null)
             return;
 
         counterId++;
@@ -29,7 +28,6 @@ public partial class MainPage : ContentPage
             HorizontalOptions = LayoutOptions.Center
         };
 
-        // Use an Entry so the number is editable
         var valueEntry = new Entry
         {
             Text = currentValue.ToString(),
@@ -40,7 +38,6 @@ public partial class MainPage : ContentPage
             Keyboard = Keyboard.Numeric
         };
 
-        // Ensure only valid integers get stored; revert to last known good value on invalid input.
         valueEntry.TextChanged += (s, args) =>
         {
             var newText = args.NewTextValue ?? string.Empty;
@@ -51,23 +48,18 @@ public partial class MainPage : ContentPage
             else if (string.IsNullOrWhiteSpace(newText))
             {
                 currentValue = 0;
-                // Prevent recursive set when already "0"
                 if (valueEntry.Text != "0")
                     valueEntry.Text = "0";
             }
             else
             {
-                // revert to last known good value
+
                 if (valueEntry.Text != currentValue.ToString())
                     valueEntry.Text = currentValue.ToString();
             }
         };
 
-        // Allow hitting "Enter" to dismiss the keyboard
-        valueEntry.Completed += (s, args) =>
-        {
-            // No-op: Completed will hide keyboard on mobile platforms
-        };
+
 
         var plusButton = new Button
         {
