@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\Counter.csproj": {}
+    "C:\\Users\\szymo\\Desktop\\cntr\\Counter\\Counter\\Counter.csproj": {}
   },
   "projects": {
-    "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\Counter.csproj": {
+    "C:\\Users\\szymo\\Desktop\\cntr\\Counter\\Counter\\Counter.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\Counter.csproj",
+        "projectUniqueName": "C:\\Users\\szymo\\Desktop\\cntr\\Counter\\Counter\\Counter.csproj",
         "projectName": "Counter",
-        "projectPath": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\Counter.csproj",
+        "projectPath": "C:\\Users\\szymo\\Desktop\\cntr\\Counter\\Counter\\Counter.csproj",
         "packagesPath": "C:\\Users\\szymo\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\obj\\",
+        "outputPath": "C:\\Users\\szymo\\Desktop\\cntr\\Counter\\Counter\\obj\\",
         "projectStyle": "PackageReference",
         "crossTargeting": true,
         "fallbackFolders": [

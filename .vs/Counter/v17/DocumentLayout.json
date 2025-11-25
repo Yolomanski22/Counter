@@ -1,42 +1,34 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\",
+  "WorkspaceRootPath": "C:\\Users\\szymo\\Desktop\\cntr\\Counter\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|c:\\users\\szymo\\desktop\\visual studio\\counter\\counter\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|c:\\users\\szymo\\desktop\\cntr\\counter\\counter\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|solutionrelative:counter\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|c:\\users\\szymo\\desktop\\visual studio\\counter\\counter\\nameentrypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|solutionrelative:counter\\nameentrypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|c:\\users\\szymo\\desktop\\visual studio\\counter\\counter\\nameentrypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|solutionrelative:counter\\nameentrypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|c:\\users\\szymo\\desktop\\visual studio\\counter\\counter\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|c:\\users\\szymo\\desktop\\cntr\\counter\\counter\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|solutionrelative:counter\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|c:\\users\\szymo\\desktop\\visual studio\\counter\\counter\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|solutionrelative:counter\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|c:\\users\\szymo\\desktop\\visual studio\\counter\\counter\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|solutionrelative:counter\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|c:\\users\\szymo\\desktop\\visual studio\\counter\\counter\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|solutionrelative:counter\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|c:\\users\\szymo\\desktop\\visual studio\\counter\\counter\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|c:\\users\\szymo\\desktop\\cntr\\counter\\counter\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|solutionrelative:counter\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|c:\\users\\szymo\\desktop\\visual studio\\counter\\counter\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|c:\\users\\szymo\\desktop\\cntr\\counter\\counter\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|solutionrelative:counter\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|c:\\users\\szymo\\desktop\\cntr\\counter\\counter\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|solutionrelative:counter\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|c:\\users\\szymo\\desktop\\cntr\\counter\\counter\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|solutionrelative:counter\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|c:\\users\\szymo\\desktop\\cntr\\counter\\counter\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3FDE99E-CFD2-4F07-95E4-867FE65EF008}|Counter\\Counter.csproj|solutionrelative:counter\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,7 +38,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 14,
+          "SelectedChildIndex": 12,
           "Children": [
             {
               "$type": "Bookmark",
@@ -82,35 +74,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "NameEntryPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\NameEntryPage.xaml.cs",
-              "RelativeDocumentMoniker": "Counter\\NameEntryPage.xaml.cs",
-              "ToolTip": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\NameEntryPage.xaml.cs",
-              "RelativeToolTip": "Counter\\NameEntryPage.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-10T14:29:21.637Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "NameEntryPage.xaml",
-              "DocumentMoniker": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\NameEntryPage.xaml",
-              "RelativeDocumentMoniker": "Counter\\NameEntryPage.xaml",
-              "ToolTip": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\NameEntryPage.xaml",
-              "RelativeToolTip": "Counter\\NameEntryPage.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-11-10T14:29:14.572Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 6,
               "Title": "App.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\szymo\\Desktop\\cntr\\Counter\\Counter\\App.xaml.cs",
               "RelativeDocumentMoniker": "Counter\\App.xaml.cs",
-              "ToolTip": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\szymo\\Desktop\\cntr\\Counter\\Counter\\App.xaml.cs",
               "RelativeToolTip": "Counter\\App.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -118,11 +86,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 2,
               "Title": "App.xaml",
-              "DocumentMoniker": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\App.xaml",
+              "DocumentMoniker": "C:\\Users\\szymo\\Desktop\\cntr\\Counter\\Counter\\App.xaml",
               "RelativeDocumentMoniker": "Counter\\App.xaml",
-              "ToolTip": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\App.xaml",
+              "ToolTip": "C:\\Users\\szymo\\Desktop\\cntr\\Counter\\Counter\\App.xaml",
               "RelativeToolTip": "Counter\\App.xaml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
@@ -130,11 +98,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 3,
               "Title": "MauiProgram.cs",
-              "DocumentMoniker": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\szymo\\Desktop\\cntr\\Counter\\Counter\\MauiProgram.cs",
               "RelativeDocumentMoniker": "Counter\\MauiProgram.cs",
-              "ToolTip": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\szymo\\Desktop\\cntr\\Counter\\Counter\\MauiProgram.cs",
               "RelativeToolTip": "Counter\\MauiProgram.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -142,11 +110,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "AppShell.xaml",
-              "DocumentMoniker": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\szymo\\Desktop\\cntr\\Counter\\Counter\\AppShell.xaml",
               "RelativeDocumentMoniker": "Counter\\AppShell.xaml",
-              "ToolTip": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\szymo\\Desktop\\cntr\\Counter\\Counter\\AppShell.xaml",
               "RelativeToolTip": "Counter\\AppShell.xaml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
@@ -156,22 +124,22 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "MainPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\szymo\\Desktop\\cntr\\Counter\\Counter\\MainPage.xaml.cs",
               "RelativeDocumentMoniker": "Counter\\MainPage.xaml.cs",
-              "ToolTip": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\szymo\\Desktop\\cntr\\Counter\\Counter\\MainPage.xaml.cs",
               "RelativeToolTip": "Counter\\MainPage.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-28T19:50:55.677Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "AppShell.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\szymo\\Desktop\\cntr\\Counter\\Counter\\AppShell.xaml.cs",
               "RelativeDocumentMoniker": "Counter\\AppShell.xaml.cs",
-              "ToolTip": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\szymo\\Desktop\\cntr\\Counter\\Counter\\AppShell.xaml.cs",
               "RelativeToolTip": "Counter\\AppShell.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -179,15 +147,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
               "Title": "MainPage.xaml",
-              "DocumentMoniker": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\szymo\\Desktop\\cntr\\Counter\\Counter\\MainPage.xaml",
               "RelativeDocumentMoniker": "Counter\\MainPage.xaml",
-              "ToolTip": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\szymo\\Desktop\\cntr\\Counter\\Counter\\MainPage.xaml",
               "RelativeToolTip": "Counter\\MainPage.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-10-28T19:50:37.688Z"
+              "WhenOpened": "2025-10-28T19:50:37.688Z",
+              "EditorCaption": ""
             }
           ]
         }

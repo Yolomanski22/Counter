@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "IPS4YvUhG7Y=",
+  "dgSpecHash": "M01xVwzP8PU=",
   "success": true,
-  "projectFilePath": "C:\\Users\\szymo\\Desktop\\Visual Studio\\Counter\\Counter\\Counter.csproj",
+  "projectFilePath": "C:\\Users\\szymo\\Desktop\\cntr\\Counter\\Counter\\Counter.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\szymo\\.nuget\\packages\\googlegson\\2.10.1.4\\googlegson.2.10.1.4.nupkg.sha512",
     "C:\\Users\\szymo\\.nuget\\packages\\microsoft.extensions.configuration\\8.0.0\\microsoft.extensions.configuration.8.0.0.nupkg.sha512",

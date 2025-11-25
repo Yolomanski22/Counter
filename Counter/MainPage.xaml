@@ -6,17 +6,20 @@
     Title="Counter">
 
     <VerticalStackLayout Padding="20" Spacing="15">
-        <Button 
-            Text="Add counter"
-            Clicked="OnAddCounterClicked"
-            HorizontalOptions="Center"
-            FontSize="20"
-            BackgroundColor="#0078D7"
-            TextColor="White"
-            CornerRadius="10"/>
 
-        <ScrollView>
-            <VerticalStackLayout x:Name="CountersContainer" Spacing="15" />
-        </ScrollView>
+        <Entry x:Name="NumberEntry"
+           Text="0"
+           Keyboard="Numeric"
+           HorizontalOptions="Center"
+           WidthRequest="100"
+           HorizontalTextAlignment="Center" />
+
+        <Button Text="- 1"
+            Clicked="OnSubtractClicked" />
+
+        <Button Text="+ 1"
+            Clicked="OnAddClicked" />
+
     </VerticalStackLayout>
+
 </ContentPage>
