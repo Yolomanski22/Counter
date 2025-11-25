@@ -1,105 +1,84 @@
-﻿namespace Counter;
+﻿using Microsoft.Maui.Controls;
+using Counter.Models;
+
+namespace Counter;
 
 public partial class MainPage : ContentPage
 {
-    int counterId = 0;
+    List<CounterModel> counters = new();
 
     public MainPage()
     {
         InitializeComponent();
     }
 
-    private async void OnAddCounterClicked(object sender, EventArgs e)
+
+    private void OnAddCounterClicked(object sender, EventArgs e)
     {
-
-        var name = await NameEntryPage.GetNameAsync();
-
-        if (name is null)
+        string name = CounterNameEntry.Text;
+        if (string.IsNullOrWhiteSpace(name))
             return;
 
-        counterId++;
-        int currentValue = 0;
+        int startValue = 0;
+        int.TryParse(CounterStartValueEntry.Text, out startValue);
 
-        var titleLabel = new Label
+        var counter = new CounterModel { Name = name, Value = startValue };
+        counters.Add(counter);
+        AddCounterToUI(counter);
+
+        CounterNameEntry.Text = "";
+        CounterStartValueEntry.Text = "";
+    }
+
+    private void AddCounterToUI(CounterModel counter)
+    {
+        var nameLabel = new Label
         {
-            Text = string.IsNullOrWhiteSpace(name) ? $"Counter #{counterId}" : name,
-            FontAttributes = FontAttributes.Bold,
-            FontSize = 20,
+            Text = counter.Name,
+            FontSize = 18,
             HorizontalOptions = LayoutOptions.Center
         };
 
-        var valueEntry = new Entry
+        var counterLabel = new Label
         {
-            Text = currentValue.ToString(),
+            Text = counter.Value.ToString(),
             FontSize = 32,
-            WidthRequest = 100,
-            HorizontalOptions = LayoutOptions.Center,
-            HorizontalTextAlignment = TextAlignment.Center,
-            Keyboard = Keyboard.Numeric
+            HorizontalOptions = LayoutOptions.Center
         };
 
-        valueEntry.TextChanged += (s, args) =>
+        var minusButton = new Button { Text = "-", WidthRequest = 60, Margin = 2 };
+        var plusButton = new Button { Text = "+", WidthRequest = 60, Margin = 2 };
+
+        minusButton.Clicked += (s, e) =>
         {
-            var newText = args.NewTextValue ?? string.Empty;
-            if (int.TryParse(newText, out var parsed))
+            counter.Value--;
+            counterLabel.Text = counter.Value.ToString();
+
+        };
+
+        plusButton.Clicked += (s, e) =>
+        {
+            counter.Value++;
+            counterLabel.Text = counter.Value.ToString();
+
+        };
+
+        var layout = new VerticalStackLayout
+        {
+            Margin = new Thickness(0, 10),
+            Padding = 10,
+            Children =
             {
-                currentValue = parsed;
-            }
-            else if (string.IsNullOrWhiteSpace(newText))
-            {
-                currentValue = 0;
-                if (valueEntry.Text != "0")
-                    valueEntry.Text = "0";
-            }
-            else
-            {
-
-                if (valueEntry.Text != currentValue.ToString())
-                    valueEntry.Text = currentValue.ToString();
+                nameLabel,
+                counterLabel,
+                new HorizontalStackLayout
+                {
+                    HorizontalOptions = LayoutOptions.Center,
+                    Children = { minusButton, plusButton }
+                }
             }
         };
 
-
-
-        var plusButton = new Button
-        {
-            Text = "+",
-            WidthRequest = 60,
-            FontSize = 20
-        };
-
-        var minusButton = new Button
-        {
-            Text = "-",
-            WidthRequest = 60,
-            FontSize = 20
-        };
-
-        plusButton.Clicked += (s, args) =>
-        {
-            currentValue++;
-            valueEntry.Text = currentValue.ToString();
-        };
-
-        minusButton.Clicked += (s, args) =>
-        {
-            currentValue--;
-            valueEntry.Text = currentValue.ToString();
-        };
-
-        var counterRow = new HorizontalStackLayout
-        {
-            Spacing = 20,
-            HorizontalOptions = LayoutOptions.Center,
-            Children = { minusButton, valueEntry, plusButton }
-        };
-
-        var counterLayout = new VerticalStackLayout
-        {
-            Padding = new Thickness(0, 10),
-            Children = { titleLabel, counterRow }
-        };
-
-        CountersContainer.Children.Add(counterLayout);
+        CountersContainer.Children.Add(layout);
     }
 }
